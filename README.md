@@ -6,7 +6,10 @@ faction's). The choice sets the hearthstone too. `.temucraft startzone` asks aga
 
 The zones and spots come from `playercreateinfo`. The module's SQL opens the starting-zone quests to the whole
 faction (quests for some races of one faction become open to all of it; old values in
-`mod_temucraft_starting_zone_quest_backup`), so every zone has its quests for whoever begins there.
+`mod_temucraft_starting_zone_quest_backup`), so every zone has its quests for whoever begins there. It covers the
+quests sorted under the zone and under its starting subzone (Northshire, Coldridge Valley, Shadowglen, Ammen Vale,
+Valley of Trials, Deathknell, Camp Narache, Sunstrider Isle), and it only adds race bits, so it can run before or after
+mod-temucraft's `temucraft_quest_races_custom.sql`, which adds the custom races of each faction.
 
 Each choice is named after the starting subzone (Valley of Trials, Deathknell, Camp Narache, Sunstrider Isle,
 Northshire, Coldridge Valley, Shadowglen, Ammen Vale, and the subzone at the spot of any custom race's start), and the
